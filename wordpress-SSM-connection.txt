@@ -1,0 +1,24 @@
+SSM CONNECTION 
+--- dev ---
+ aws ssm start-session --target i-04aa3a1b27c250d12 \
+    --document-name AWS-StartPortForwardingSessionToRemoteHost \
+    --parameters '{"host":["df2-dev.cjmqu280eh0n.us-east-2.rds.amazonaws.com"],"portNumber":["1521"],"localPortNumber":["1521"]}'
+    
+-- prod ---
+
+aws ssm start-session --region us-east-2 --target i-0583d349b07f3e2d5 \
+    --document-name AWS-StartPortForwardingSessionToRemoteHost \
+    --parameters '{"host":["df2.cjmqu280eh0n.us-east-2.rds.amazonaws.com"],"portNumber":["1521"],"localPortNumber":["1522"]}'
+    
+WORDPRESS
+---prod---
+aws ssm start-session --region us-east-2 --target i-0884d35692c4c06a7 \
+    --document-name AWS-StartPortForwardingSessionToRemoteHost \
+    --parameters '{"host":["hgr24-wp-prod-db.cjmqu280eh0n.us-east-2.rds.amazonaws.com"],"portNumber":["3306"],"localPortNumber":["3307"]}'
+    
+--staging--
+aws ssm start-session --region us-east-2 --target i-0884d35692c4c06a7 \
+    --document-name AWS-StartPortForwardingSessionToRemoteHost \
+    --parameters '{"host":["hgr24-wp-qa-db.cjmqu280eh0n.us-east-2.rds.amazonaws.com"],"portNumber":["3306"],"localPortNumber":["3308"]}'
+    
+    

@@ -1,0 +1,466 @@
+{
+  "orderId": "14-15307-12186",
+  "legacyOrderId": "14-15307-12186",
+  "creationDate": "2026-10-19T06:54:57.000Z",
+  "lastModifiedDate": "2026-11-06T14:59:48.000Z",
+  "orderFulfillmentStatus": "FULFILLED",
+  "orderPaymentStatus": "PAID",
+  "sellerId": "hgrauctions",
+  "buyer": {
+    "username": "ty_617738",
+    "taxAddress": {
+      "city": "Priestdale",
+      "stateOrProvince": "QLD",
+      "postalCode": "4127",
+      "countryCode": "AU"
+    },
+    "buyerRegistrationAddress": {
+      "fullName": "Tyler |",
+      "contactAddress": {
+        "addressLine1": "Priestdale Rd",
+        "city": "Priestdale",
+        "stateOrProvince": "Queensland",
+        "postalCode": "4127",
+        "countryCode": "AU"
+      },
+      "primaryPhone": {
+        "phoneNumber": "413730387"
+      }
+    }
+  },
+  "pricingSummary": {
+    "priceSubtotal": {
+      "value": "187.95",
+      "currency": "USD"
+    },
+    "deliveryCost": {
+      "value": "26.45",
+      "currency": "USD"
+    },
+    "deliveryDiscount": {
+      "value": "-134.65",
+      "currency": "USD"
+    },
+    "total": {
+      "value": "214.4",
+      "currency": "USD"
+    }
+  },
+  "cancelStatus": {
+    "cancelState": "NONE_REQUESTED",
+    "cancelRequests": []
+  },
+  "paymentSummary": {
+    "totalDueSeller": {
+      "value": "186.76",
+      "currency": "USD"
+    },
+    "refunds": [],
+    "payments": [
+      {
+        "paymentMethod": "EBAY",
+        "paymentReferenceId": "420012_S",
+        "paymentDate": "2026-10-19T06:54:57.524Z",
+        "amount": {
+          "value": "186.76",
+          "currency": "USD"
+        },
+        "paymentStatus": "PAID"
+      }
+    ]
+  },
+  "fulfillmentStartInstructions": [
+    {
+      "fulfillmentInstructionsType": "SHIP_TO",
+      "minEstimatedDeliveryDate": "2026-11-05T13:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2026-11-16T13:00:00.000Z",
+      "finalDestinationAddress": {
+        "addressLine1": "727 Priestdale Road",
+        "city": "Priestdale",
+        "stateOrProvince": "QLD",
+        "postalCode": "4127",
+        "countryCode": "AU"
+      },
+      "ebaySupportedFulfillment": true,
+      "shippingStep": {
+        "shipTo": {
+          "fullName": "eIS C/O Tyler |",
+          "contactAddress": {
+            "addressLine1": "110 Internationale Blvd",
+            "addressLine2": "evtn:p2hf8mw",
+            "city": "Glendale Heights",
+            "stateOrProvince": "IL",
+            "postalCode": "60139-2080",
+            "countryCode": "US"
+          },
+          "primaryPhone": {
+            "phoneNumber": "+1 866 540 3229"
+          }
+        },
+        "shippingCarrierCode": "FedEx",
+        "shippingServiceCode": "FedExHomeDelivery",
+        "shipToReferenceId": "P2HF8MW"
+      }
+    }
+  ],
+  "fulfillmentHrefs": [
+    "https://api.ebay.com/sell/fulfillment/v1/order/14-15307-12186/shipping_fulfillment/384246525771"
+  ],
+  "lineItems": [
+    {
+      "lineItemId": "10085725628814",
+      "legacyItemId": "376862118131",
+      "sku": "12250980387",
+      "title": "OMRON NX-SL3300 NX-SERIES SAFETY CONTROLLER  12250980387",
+      "lineItemCost": {
+        "value": "34.99",
+        "currency": "USD"
+      },
+      "quantity": 1,
+      "soldFormat": "FIXED_PRICE",
+      "listingMarketplaceId": "EBAY_US",
+      "purchaseMarketplaceId": "EBAY_AU",
+      "lineItemFulfillmentStatus": "FULFILLED",
+      "total": {
+        "value": "40.28",
+        "currency": "USD"
+      },
+      "deliveryCost": {
+        "shippingCost": {
+          "value": "5.29",
+          "currency": "USD"
+        },
+        "discountAmount": {
+          "value": "26.93",
+          "currency": "USD"
+        },
+        "importCharges": {
+          "value": "0.0",
+          "currency": "USD"
+        },
+        "shippingIntermediationFee": {
+          "value": "0.0",
+          "currency": "USD"
+        }
+      },
+      "appliedPromotions": [],
+      "taxes": [],
+      "ebayCollectAndRemitTaxes": [
+        {
+          "taxType": "GST",
+          "amount": {
+            "value": "4.03",
+            "currency": "USD"
+          },
+          "collectionMethod": "NET",
+          "ebayReference": {
+            "name": "GST",
+            "value": "ABN#64652016681"
+          }
+        }
+      ],
+      "properties": {
+        "buyerProtection": true
+      },
+      "lineItemFulfillmentInstructions": {
+        "minEstimatedDeliveryDate": "2026-11-05T13:00:00.000Z",
+        "maxEstimatedDeliveryDate": "2026-11-16T13:00:00.000Z",
+        "shipByDate": "2026-10-24T03:59:59.000Z",
+        "guaranteedDelivery": false
+      },
+      "itemLocation": {
+        "location": "Euclid, Ohio",
+        "countryCode": "US",
+        "postalCode": "44117"
+      },
+      "purchaseSource": "CORE"
+    },
+    {
+      "lineItemId": "10085725628914",
+      "legacyItemId": "297948543344",
+      "sku": "12250980700",
+      "title": "OMRON NX-SERIES SAFETY CONTROL UNIT, 5PCS NX-SIH400",
+      "lineItemCost": {
+        "value": "49.99",
+        "currency": "USD"
+      },
+      "quantity": 1,
+      "soldFormat": "FIXED_PRICE",
+      "listingMarketplaceId": "EBAY_US",
+      "purchaseMarketplaceId": "EBAY_AU",
+      "lineItemFulfillmentStatus": "FULFILLED",
+      "total": {
+        "value": "55.28",
+        "currency": "USD"
+      },
+      "deliveryCost": {
+        "shippingCost": {
+          "value": "5.29",
+          "currency": "USD"
+        },
+        "discountAmount": {
+          "value": "26.93",
+          "currency": "USD"
+        },
+        "importCharges": {
+          "value": "0.0",
+          "currency": "USD"
+        },
+        "shippingIntermediationFee": {
+          "value": "0.0",
+          "currency": "USD"
+        }
+      },
+      "appliedPromotions": [],
+      "taxes": [],
+      "ebayCollectAndRemitTaxes": [
+        {
+          "taxType": "GST",
+          "amount": {
+            "value": "5.53",
+            "currency": "USD"
+          },
+          "collectionMethod": "NET",
+          "ebayReference": {
+            "name": "GST",
+            "value": "ABN#64652016681"
+          }
+        }
+      ],
+      "properties": {
+        "buyerProtection": true
+      },
+      "lineItemFulfillmentInstructions": {
+        "minEstimatedDeliveryDate": "2026-11-05T13:00:00.000Z",
+        "maxEstimatedDeliveryDate": "2026-11-16T13:00:00.000Z",
+        "shipByDate": "2026-10-24T03:59:59.000Z",
+        "guaranteedDelivery": false
+      },
+      "itemLocation": {
+        "location": "Euclid, Ohio",
+        "countryCode": "US",
+        "postalCode": "44117"
+      },
+      "purchaseSource": "CORE"
+    },
+    {
+      "lineItemId": "10085725629014",
+      "legacyItemId": "358112870823",
+      "sku": "12250980361",
+      "title": "OMRON NX-SOD400 CONTROL SAFETY UNIT, 2PCS  12250980361",
+      "lineItemCost": {
+        "value": "33.99",
+        "currency": "USD"
+      },
+      "quantity": 1,
+      "soldFormat": "FIXED_PRICE",
+      "listingMarketplaceId": "EBAY_US",
+      "purchaseMarketplaceId": "EBAY_AU",
+      "lineItemFulfillmentStatus": "FULFILLED",
+      "total": {
+        "value": "39.28",
+        "currency": "USD"
+      },
+      "deliveryCost": {
+        "shippingCost": {
+          "value": "5.29",
+          "currency": "USD"
+        },
+        "discountAmount": {
+          "value": "26.93",
+          "currency": "USD"
+        },
+        "importCharges": {
+          "value": "0.0",
+          "currency": "USD"
+        },
+        "shippingIntermediationFee": {
+          "value": "0.0",
+          "currency": "USD"
+        }
+      },
+      "appliedPromotions": [],
+      "taxes": [],
+      "ebayCollectAndRemitTaxes": [
+        {
+          "taxType": "GST",
+          "amount": {
+            "value": "3.93",
+            "currency": "USD"
+          },
+          "collectionMethod": "NET",
+          "ebayReference": {
+            "name": "GST",
+            "value": "ABN#64652016681"
+          }
+        }
+      ],
+      "properties": {
+        "buyerProtection": true
+      },
+      "lineItemFulfillmentInstructions": {
+        "minEstimatedDeliveryDate": "2026-11-05T13:00:00.000Z",
+        "maxEstimatedDeliveryDate": "2026-11-16T13:00:00.000Z",
+        "shipByDate": "2026-10-24T03:59:59.000Z",
+        "guaranteedDelivery": false
+      },
+      "itemLocation": {
+        "location": "Euclid, Ohio",
+        "countryCode": "US",
+        "postalCode": "44117"
+      },
+      "purchaseSource": "CORE"
+    },
+    {
+      "lineItemId": "10085725629114",
+      "legacyItemId": "297932419831",
+      "sku": "12250980359",
+      "title": "OMRON NX-SOD400 CONTROL SAFETY UNIT, 2PCS  12250980359",
+      "lineItemCost": {
+        "value": "33.99",
+        "currency": "USD"
+      },
+      "quantity": 1,
+      "soldFormat": "FIXED_PRICE",
+      "listingMarketplaceId": "EBAY_US",
+      "purchaseMarketplaceId": "EBAY_AU",
+      "lineItemFulfillmentStatus": "FULFILLED",
+      "total": {
+        "value": "39.28",
+        "currency": "USD"
+      },
+      "deliveryCost": {
+        "shippingCost": {
+          "value": "5.29",
+          "currency": "USD"
+        },
+        "discountAmount": {
+          "value": "26.93",
+          "currency": "USD"
+        },
+        "importCharges": {
+          "value": "0.0",
+          "currency": "USD"
+        },
+        "shippingIntermediationFee": {
+          "value": "0.0",
+          "currency": "USD"
+        }
+      },
+      "appliedPromotions": [],
+      "taxes": [],
+      "ebayCollectAndRemitTaxes": [
+        {
+          "taxType": "GST",
+          "amount": {
+            "value": "3.93",
+            "currency": "USD"
+          },
+          "collectionMethod": "NET",
+          "ebayReference": {
+            "name": "GST",
+            "value": "ABN#64652016681"
+          }
+        }
+      ],
+      "properties": {
+        "buyerProtection": true
+      },
+      "lineItemFulfillmentInstructions": {
+        "minEstimatedDeliveryDate": "2026-11-05T13:00:00.000Z",
+        "maxEstimatedDeliveryDate": "2026-11-16T13:00:00.000Z",
+        "shipByDate": "2026-10-24T03:59:59.000Z",
+        "guaranteedDelivery": false
+      },
+      "itemLocation": {
+        "location": "Euclid, Ohio",
+        "countryCode": "US",
+        "postalCode": "44117"
+      },
+      "purchaseSource": "CORE"
+    },
+    {
+      "lineItemId": "10085725629214",
+      "legacyItemId": "297932420355",
+      "sku": "12250980388",
+      "title": "OMRON NX-SL3300 NX-SERIES SAFETY CONTROLLER UNIT  12250980388",
+      "lineItemCost": {
+        "value": "34.99",
+        "currency": "USD"
+      },
+      "quantity": 1,
+      "soldFormat": "FIXED_PRICE",
+      "listingMarketplaceId": "EBAY_US",
+      "purchaseMarketplaceId": "EBAY_AU",
+      "lineItemFulfillmentStatus": "FULFILLED",
+      "total": {
+        "value": "40.28",
+        "currency": "USD"
+      },
+      "deliveryCost": {
+        "shippingCost": {
+          "value": "5.29",
+          "currency": "USD"
+        },
+        "discountAmount": {
+          "value": "26.93",
+          "currency": "USD"
+        },
+        "importCharges": {
+          "value": "0.0",
+          "currency": "USD"
+        },
+        "shippingIntermediationFee": {
+          "value": "0.0",
+          "currency": "USD"
+        }
+      },
+      "appliedPromotions": [],
+      "taxes": [],
+      "ebayCollectAndRemitTaxes": [
+        {
+          "taxType": "GST",
+          "amount": {
+            "value": "4.03",
+            "currency": "USD"
+          },
+          "collectionMethod": "NET",
+          "ebayReference": {
+            "name": "GST",
+            "value": "ABN#64652016681"
+          }
+        }
+      ],
+      "properties": {
+        "buyerProtection": true
+      },
+      "lineItemFulfillmentInstructions": {
+        "minEstimatedDeliveryDate": "2026-11-05T13:00:00.000Z",
+        "maxEstimatedDeliveryDate": "2026-11-16T13:00:00.000Z",
+        "shipByDate": "2026-10-24T03:59:59.000Z",
+        "guaranteedDelivery": false
+      },
+      "itemLocation": {
+        "location": "Euclid, Ohio",
+        "countryCode": "US",
+        "postalCode": "44117"
+      },
+      "purchaseSource": "CORE"
+    }
+  ],
+  "ebayCollectAndRemitTax": true,
+  "salesRecordReference": "655480",
+  "totalFeeBasisAmount": {
+    "value": "235.85",
+    "currency": "USD"
+  },
+  "program": {
+    "ebayInternationalShipping": {
+      "returnsManagedBy": "EBAY"
+    }
+  },
+  "totalMarketplaceFee": {
+    "value": "27.64",
+    "currency": "USD"
+  }
+}

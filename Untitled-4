@@ -1,0 +1,161 @@
+{
+  "orderId": "24-15465-53321",
+  "legacyOrderId": "24-15465-53321",
+  "creationDate": "2026-11-25T14:10:28.000Z",
+  "lastModifiedDate": "2026-11-25T14:10:30.000Z",
+  "orderFulfillmentStatus": "NOT_STARTED",
+  "orderPaymentStatus": "PAID",
+  "sellerId": "hgrauctions",
+  "buyer": {
+    "username": "daugu_dariu",
+    "taxAddress": {
+      "city": "Marietta",
+      "stateOrProvince": "GA",
+      "postalCode": "30062-2661",
+      "countryCode": "US"
+    },
+    "buyerRegistrationAddress": {
+      "fullName": "Darius Daugudis",
+      "contactAddress": {
+        "addressLine1": "2714 Whitehurst Dr NE",
+        "city": "Marietta",
+        "stateOrProvince": "GA",
+        "postalCode": "30062",
+        "countryCode": "US"
+      },
+      "primaryPhone": {
+        "phoneNumber": "4045142529"
+      },
+      "email": "06e8a782acc8b8baee16@members.ebay.com"
+    }
+  },
+  "pricingSummary": {
+    "priceSubtotal": {
+      "value": "300.0",
+      "currency": "USD"
+    },
+    "deliveryCost": {
+      "value": "55.72",
+      "currency": "USD"
+    },
+    "total": {
+      "value": "355.72",
+      "currency": "USD"
+    }
+  },
+  "cancelStatus": {
+    "cancelState": "NONE_REQUESTED",
+    "cancelRequests": []
+  },
+  "paymentSummary": {
+    "totalDueSeller": {
+      "value": "307.43",
+      "currency": "USD"
+    },
+    "refunds": [],
+    "payments": [
+      {
+        "paymentMethod": "EBAY",
+        "paymentReferenceId": "420005_S",
+        "paymentDate": "2026-11-25T14:10:28.192Z",
+        "amount": {
+          "value": "307.43",
+          "currency": "USD"
+        },
+        "paymentStatus": "PAID"
+      }
+    ]
+  },
+  "fulfillmentStartInstructions": [
+    {
+      "fulfillmentInstructionsType": "SHIP_TO",
+      "minEstimatedDeliveryDate": "2026-11-30T08:00:00.000Z",
+      "maxEstimatedDeliveryDate": "2026-12-03T08:00:00.000Z",
+      "ebaySupportedFulfillment": false,
+      "shippingStep": {
+        "shipTo": {
+          "fullName": "Darius Daugudis",
+          "contactAddress": {
+            "addressLine1": "2714 Whitehurst dr.",
+            "city": "Marietta",
+            "stateOrProvince": "GA",
+            "postalCode": "30062-2661",
+            "countryCode": "US"
+          },
+          "primaryPhone": {
+            "phoneNumber": "4045142529"
+          },
+          "email": "06e8a782acc8b8baee16@members.ebay.com"
+        },
+        "shippingCarrierCode": "FedEx",
+        "shippingServiceCode": "FedExHomeDelivery"
+      }
+    }
+  ],
+  "fulfillmentHrefs": [],
+  "lineItems": [
+    {
+      "lineItemId": "10085623774024",
+      "legacyItemId": "298706036318",
+      "sku": "08250561709",
+      "title": "ALLEN BRADLEY 1394C-SJT22-A DIGITAL SERVO CONTROLLER  08250561709",
+      "lineItemCost": {
+        "value": "300.0",
+        "currency": "USD"
+      },
+      "quantity": 1,
+      "soldFormat": "FIXED_PRICE",
+      "listingMarketplaceId": "EBAY_US",
+      "purchaseMarketplaceId": "EBAY_US",
+      "lineItemFulfillmentStatus": "NOT_STARTED",
+      "total": {
+        "value": "355.72",
+        "currency": "USD"
+      },
+      "deliveryCost": {
+        "shippingCost": {
+          "value": "55.72",
+          "currency": "USD"
+        }
+      },
+      "appliedPromotions": [],
+      "taxes": [],
+      "ebayCollectAndRemitTaxes": [
+        {
+          "taxType": "STATE_SALES_TAX",
+          "amount": {
+            "value": "21.34",
+            "currency": "USD"
+          },
+          "collectionMethod": "NET"
+        }
+      ],
+      "properties": {
+        "fromBestOffer": true,
+        "buyerProtection": true
+      },
+      "lineItemFulfillmentInstructions": {
+        "minEstimatedDeliveryDate": "2026-11-30T08:00:00.000Z",
+        "maxEstimatedDeliveryDate": "2026-12-03T08:00:00.000Z",
+        "shipByDate": "2026-12-03T04:59:59.000Z",
+        "guaranteedDelivery": false
+      },
+      "itemLocation": {
+        "location": "Euclid, Ohio",
+        "countryCode": "US",
+        "postalCode": "44117"
+      },
+      "purchaseSource": "CORE"
+    }
+  ],
+  "ebayCollectAndRemitTax": true,
+  "salesRecordReference": "656181",
+  "totalFeeBasisAmount": {
+    "value": "377.06",
+    "currency": "USD"
+  },
+  "totalMarketplaceFee": {
+    "value": "48.29",
+    "currency": "USD"
+  }
+}
